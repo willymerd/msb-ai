@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+.chat-markdown {
+  @apply whitespace-pre-wrap leading-6;
+}
+
+.chat-markdown p {
+  @apply mb-2;
+}
+
+.chat-markdown ul {
+  @apply mb-2 list-disc pl-5;
+}
+
+.chat-markdown ol {
+  @apply mb-2 list-decimal pl-5;
+}
+
+.chat-markdown li {
+  @apply mb-1;
+}
+
+.chat-markdown strong {
+  @apply font-semibold;
+}
+
+.chat-markdown em {
+  @apply italic;
+}
+
+.chat-markdown code {
+  @apply rounded bg-zinc-100 px-1 py-0.5 text-[0.9em];
+}
